@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.pixel-btn {
+  @apply bg-orange-500 text-white px-4 py-2 border border-black;
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+  image-rendering: pixelated;
+  box-shadow:
+    3px 0 0 0 #000,
+    -3px 0 0 0 #000,
+    0 3px 0 0 #000,
+    0 -3px 0 0 #000;
+}
